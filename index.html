@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en" class="flat">
+<head>
+<meta charset="utf-8">
+<title>KaizenByte by Ace Kenway</title>
+<meta name="description" content="Ace Kenway is a Marine Corps veteran and cybersecurity student with Security+ and Network+. Eight finished projects, one byte. Flip the switches and try each one.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#e81f27">
+<link rel="canonical" href="https://kaizenbyte.dev/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://kaizenbyte.dev/">
+<meta property="og:image" content="https://kaizenbyte.dev/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Red opening screen with the name Ace Kenway and eight switches that count in binary">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:title" content="KaizenByte by Ace Kenway">
+<meta property="og:description" content="Eight finished projects, one byte. Flip the switches and try each one.">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Ace Kenway","affiliation":{"@type":"CollegeOrUniversity","name":"DeVry University"},"sameAs":["https://www.linkedin.com/in/acekenway","https://github.com/ImResilience-dev/KaizenByte-Dev"],"hasCredential":[{"@type":"EducationalOccupationalCredential","name":"CompTIA Security+"},{"@type":"EducationalOccupationalCredential","name":"CompTIA Network+"}]}</script>
+</head>
+<body>
+<a class="skip" href="#projects">Skip to the projects</a>
+
+<header class="hero" id="top">
+  <div class="in lead">
+    <nav class="menu" aria-label="Main">
+      <a href="#top">KaizenByte</a><a href="#projects">Projects</a><a href="#labs">Labs</a><a href="#record">Record</a><a href="#agents">Agents</a><a href="#contact">Contact</a>
+      <button id="mute" aria-pressed="true">Sound</button>
+    </nav>
+    <div class="say">
+      <h1>I am Ace Kenway.<br>I get better one bit at a time.</h1>
+      <p>I went from Marine diesel mechanic to cybersecurity student with Security+ and Network+, and I am aiming for a security operations center. These eight switches are eight projects I finished. Flip one.</p>
+      <div class="acts"><button class="b" id="inc">Add one</button><a href="#projects">Go to the projects</a></div>
+    </div>
+    <div class="num" aria-hidden="true"><b id="dec">255</b><span id="bin">11111111 in binary</span></div>
+  </div>
+  <div class="panel" id="panel">
+    <canvas id="gl" aria-hidden="true"></canvas>
+    <div class="in sw" id="sw" role="group" aria-label="Eight project switches">
+      <button role="switch" aria-checked="true" aria-label="IRON DOME, worth 128"><i></i>IRON DOME<small>128</small></button>
+      <button role="switch" aria-checked="true" aria-label="OUTRIDER, worth 64"><i></i>OUTRIDER<small>64</small></button>
+      <button role="switch" aria-checked="true" aria-label="FLINT, worth 32"><i></i>FLINT<small>32</small></button>
+      <button role="switch" aria-checked="true" aria-label="SHIELD, worth 16"><i></i>SHIELD<small>16</small></button>
+      <button role="switch" aria-checked="true" aria-label="PANDA, worth 8"><i></i>PANDA<small>8</small></button>
+      <button role="switch" aria-checked="true" aria-label="PATH, worth 4"><i></i>PATH<small>4</small></button>
+      <button role="switch" aria-checked="true" aria-label="COMPASS, worth 2"><i></i>COMPASS<small>2</small></button>
+      <button role="switch" aria-checked="true" aria-label="VIPER, worth 1"><i></i>VIPER<small>1</small></button>
+    </div>
+  </div>
+  <div class="tape"><p class="in" id="tape"><span>All eight switches are on, and that makes 255. It is the most a single byte can hold.</span></p></div>
+</header>
+
+<nav class="strip" aria-label="Projects you have tried">
+  <div class="in"><span class="bits" id="bits">
+    <a href="#irondome" aria-label="IRON DOME"></a><a href="#outrider" aria-label="OUTRIDER"></a><a href="#flint" aria-label="FLINT"></a><a href="#shield" aria-label="SHIELD"></a><a href="#panda" aria-label="PANDA"></a><a href="#path" aria-label="PATH"></a><a href="#compass" aria-label="COMPASS"></a><a href="#viper" aria-label="VIPER"></a><a href="#agents" class="ninthbit" id="b9" aria-label="My agents" hidden></a>
+  </span><b id="earn">0</b><span class="hint" id="hint">Try a project to light its bit</span><button class="cv" data-cv>Résumé</button></div>
+</nav>
+
+<main>
+<section id="projects"><div class="in">
+  <div class="lede"><h2>Eight projects you can put your hands on</h2>
+  <p>Each one started as a course project at DeVry University. The panel beside it is a small working model of the idea, built for this site. The original slides are linked if you want the full story.</p></div>
+
+  <article id="irondome" class="wide"><div class="t"><h3>IRON DOME</h3><b>Information Security, Risk Management, Offensive Tools, Network Hardening, Detection, Operations Oversight, Mitigation, Encryption</b><span>SEC285, June 2025</span>
+    <p>I hardened a Linux server in layers: file encryption, a stateful firewall, login codes from an authenticator app, and a policy for personal devices. Then I turned around and scanned it with Nmap, Netcat, Wireshark, and Nessus.</p>
+    <p>Open and close the ports. The firewall rules write themselves underneath.</p>
+    <a target="_blank" rel="noopener" href="https://0fa945c7-fdb6-439f-99e4-fc00d685050c.filesusr.com/ugd/5542a6_b36d418b66f14fc0bd56f395a184e783.pptx">Open the IRON DOME slides</a></div>
+    <div class="m red" id="irondome-demo"><div class="lanes" id="il"></div>
+      <p class="verdict" id="iv" role="status"></p>
+      <pre id="ir" tabindex="0" role="region" aria-label="Firewall rules"></pre>
+      <div class="row"><button class="c" id="ip" aria-pressed="false"><span>Pause the traffic</span></button></div></div></article>
+
+  <article id="outrider"><div class="t"><h3>OUTRIDER</h3><b>Optimized Utilization of Technology for Routing, Infrastructure, Data, and Expert Resources</b><span>NETW191, December 2024</span>
+    <p>A small office network from the ground up. I assigned addresses, split a block into two equal subnets, put them on a router, and proved every machine could reach the others.</p>
+    <p>This starts on the same split I turned in. Slide to cut the block finer, then pick a subnet.</p>
+    <p>The last number in an address is one byte, like the switches up top. Black bits pick the subnet. White bits number the machines inside it.</p>
+    <a target="_blank" rel="noopener" href="https://0fa945c7-fdb6-439f-99e4-fc00d685050c.filesusr.com/ugd/5542a6_ba5e29d8a87a4af680eb784fdc49695a.pptx">Open the OUTRIDER slides</a></div>
+    <div class="m st" id="outrider-demo"><label for="op"><span>Prefix length</span><input type="range" id="op" min="24" max="29" value="25"></label>
+      <div><div class="big" id="oh"></div><span id="os"></span></div>
+      <div class="octet" id="ob" aria-hidden="true"></div>
+      <div id="sg" role="group" aria-label="Subnets"></div>
+      <dl id="od"></dl></div></article>
+
+  <article id="flint"><div class="t"><h3>FLINT</h3><b>Foundations of Linux and IT Networking Technologies</b><span>CEIS106, March 2024</span>
+    <p>Linux from the command line up. I moved around the filesystem, wrote shell scripts, managed users and groups, and set up network interfaces on an Ubuntu machine.</p>
+    <p>The script in this terminal will not run yet. Fix its permissions and try again.</p>
+    <a target="_blank" rel="noopener" href="https://0fa945c7-fdb6-439f-99e4-fc00d685050c.filesusr.com/ugd/5542a6_bd18a42a920540febe50f6925d3b14b6.pptx">Open the FLINT slides</a></div>
+    <div class="m" id="flint-demo"><div id="term" role="log" aria-label="Terminal output" tabindex="0"></div>
+      <div><form id="tf"><span aria-hidden="true">ace$</span><input id="ti" aria-label="Terminal command" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="go" placeholder="type help"></form>
+      <div class="row" id="chips"></div></div></div></article>
+
+  <article id="shield"><div class="t"><h3>SHIELD</h3><b>Smart Home Integrated Environment for Living and Defense</b><span>CEIS101, March 2024</span>
+    <p>A home security prototype on an Arduino Uno. A distance sensor watches the approach, a door contact triggers a buzzer, and a light sensor turns on the lamp when it gets dark.</p>
+    <p>These are the real thresholds from the build. Walk the visitor in and watch the lights change.</p>
+    <a target="_blank" rel="noopener" href="https://0fa945c7-fdb6-439f-99e4-fc00d685050c.filesusr.com/ugd/5542a6_d279e02d32f64e6d8f517a9031e7f1c0.pptx">Open the SHIELD slides</a></div>
+    <div class="m st" id="shield-demo"><svg id="hs" viewBox="0 0 640 290" role="img" aria-label="A visitor walking toward a house with a distance sensor over the door">
+      <rect id="sky" width="640" height="290" fill="#fff"/><circle id="sun" cx="566" cy="52" r="26" fill="#e81f27"/>
+      <path d="M0 256H640V290H0Z" fill="#000"/>
+      <path id="z1" d="M244 256H332V270H244Z" fill="#e81f27"/><path id="z2" d="M332 256H422V270H332Z" fill="#ffc400"/><path id="z3" d="M422 256H640V270H422Z" fill="#17a34a"/>
+      <path d="M0 112 128 32 250 112V256H0Z" fill="#e81f27"/><path d="M-12 118 128 28 264 118 250 132 128 52 0 134Z" fill="#9d0d14"/>
+      <rect id="win" x="30" y="146" width="76" height="58" fill="#000"/><path d="M68 146V204M30 175H106" stroke="#e81f27" stroke-width="5"/>
+      <rect x="120" y="140" width="24" height="66" rx="3" fill="#000"/><circle id="l1" cx="132" cy="153" r="7"/><circle id="l2" cx="132" cy="173" r="7"/><circle id="l3" cx="132" cy="193" r="7"/>
+      <rect x="164" y="146" width="66" height="110" fill="#000"/><path id="door" fill="#fff"/><circle id="knob" cy="204" r="4.500" fill="#000"/>
+      <path id="beam" fill="#000"/><rect x="230" y="134" width="22" height="13" fill="#000"/>
+      <path id="buzz" d="M176 134Q197 118 218 134M168 126Q197 102 226 126" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+      <g id="man"><circle cx="0" cy="170" r="13"/><path d="M-13 188Q0 180 13 188L16 224 9 225 9 256H1L0 230-1 256H-9L-9 225-16 224Z"/></g>
+    </svg>
+    <div class="zones" id="zn"><span>Under 6 inches</span><span>6 to 12 inches</span><span>Past 12 inches</span></div>
+    <div class="told" role="status"><p class="big" id="hm"></p><p id="hm2"></p></div>
+    <label for="hd"><span>Visitor distance</span><input type="range" id="hd" min="1" max="24" value="18"></label>
+    <div class="row"><button class="c" id="hdoor" aria-pressed="false"><span>Door open</span></button><button class="c" id="hn" aria-pressed="false"><span>Night</span></button></div></div></article>
+
+  <article id="panda" class="wide"><div class="t"><h3>PANDA</h3><b>Python Analysis of Networked Data and Analytics</b><span>CEIS110, June 2024</span>
+    <p>I pulled two weeks of weather from the National Oceanic and Atmospheric Administration with Python, stored it in a SQLite database, cleaned it, and charted it.</p>
+    <p>This chart uses the first 41 rows of my own file. Drag across it and watch humidity drop as the temperature climbs.</p>
+    <a target="_blank" rel="noopener" href="https://0fa945c7-fdb6-439f-99e4-fc00d685050c.filesusr.com/ugd/5542a6_0c37022ee07d45d7bda1fb5c2a8b6156.pdf">Open the PANDA report</a></div>
+    <div class="m red" id="panda-demo"><div class="pair"><div><div class="big" id="pt"></div>temperature, white line</div><div class="blk"><div class="big" id="ph"></div>humidity, black line</div></div>
+      <svg id="pc" height="230" role="img" aria-label="Temperature and humidity across 41 weather readings. When temperature rises, humidity falls."></svg>
+      <label for="pr"><span id="pl">Reading 14 of 41</span><input type="range" id="pr" min="1" max="41" value="14" aria-label="Weather reading"></label>
+      <details><summary>Show all 41 readings</summary><div class="tb" tabindex="0" role="region" aria-label="All weather readings"><table><thead><tr><th scope="col">Reading</th><th scope="col">Temperature</th><th scope="col">Humidity</th></tr></thead><tbody id="pb"></tbody></table></div></details></div></article>
+
+  <article id="path"><div class="t"><h3>PATH</h3><b>Propagation Analysis and Transmission Handling</b><span>NETW310, February 2026</span>
+    <p>How radio signals fade on the way to you. I measured signals in time and frequency, worked out antenna gain, and calculated how much a signal loses as it spreads out.</p>
+    <p>In open space, twice the distance costs about 6 decibels on any band. Try it. This model assumes a clear line of sight and simple antennas.</p>
+    <a target="_blank" rel="noopener" href="https://0fa945c7-fdb6-439f-99e4-fc00d685050c.filesusr.com/ugd/5542a6_440a67c6fa8a4ab2b1563b6e695c1e0e.pptx">Open the PATH slides</a></div>
+    <div class="m" id="path-demo"><div role="status"><div class="big" id="wl"></div><p class="two2" id="wx"></p></div>
+      <svg id="wc" height="190" role="img" aria-label="Radio wave shrinking on its way from a tower to a phone"></svg>
+      <label for="wd"><span id="wn">Distance</span><input type="range" id="wd" min="10" max="800" step="10" value="100" aria-label="Distance"></label>
+      <div class="row"><button class="c" id="w2" aria-pressed="true"><span>2.4 gigahertz</span></button><button class="c" id="w5" aria-pressed="false"><span>5 gigahertz</span></button><button class="c" id="ww"><span>Double the distance</span></button></div></div></article>
+
+  <article id="compass"><div class="t"><h3>COMPASS</h3><b>Centralized Optimization for Multi Pedestrian Automated Signal System</b><span>CEIS114, February 2025</span>
+    <p>A traffic controller for two directions of cars plus a crosswalk, running on an ESP32 microcontroller. It has a push button, a buzzer, a countdown display, an emergency mode, and remote control from a phone.</p>
+    <p>Press the crosswalk button or send the ambulance. The lights finish their yellow before anyone moves.</p>
+    <a target="_blank" rel="noopener" href="https://0fa945c7-fdb6-439f-99e4-fc00d685050c.filesusr.com/ugd/5542a6_4ebd5b54066648179f38d25827e6a4c5.pptx">Open the COMPASS slides</a></div>
+    <div class="m st" id="compass-demo"><canvas id="tc" role="img" aria-label="Moving traffic at an intersection with working signals"></canvas>
+      <div class="lcd"><p id="tl"></p><p id="tl2"></p></div><p class="vh" id="tsr" role="status"></p>
+      <div class="row"><button class="c" id="tw"><span>Press to cross</span></button><button class="c" id="ta"><span>Send the ambulance</span></button><button class="c" id="tp"><span>Pause</span></button></div></div></article>
+
+  <article id="viper"><div class="t"><h3>VIPER</h3><b>Versatile Interface for Python Equities Reports</b><span>CEIS150, August 2024</span>
+    <p>A desktop stock tracker written in object oriented Python with a tkinter interface. It imports price history, saves it, charts it, and reports the low, high, average, and profit or loss.</p>
+    <p>Drag the two dots, or use the sliders, to run the report on 100 shares.</p>
+    <a target="_blank" rel="noopener" href="https://0fa945c7-fdb6-439f-99e4-fc00d685050c.filesusr.com/ugd/5542a6_604851ad82f546d09bc7552d2f8340bd.pptx">Open the VIPER slides</a></div>
+    <div class="m" id="viper-demo"><div><div class="big" id="vp"></div><p class="two2" id="vs"></p></div>
+      <svg id="vc" height="210" role="img" aria-label="Sample price chart with buy and sell markers"></svg>
+      <div class="duo"><label for="vb"><span id="vbn">Buy</span><input type="range" id="vb" min="1" max="59" value="12" aria-label="Buy day"></label><label for="ve"><span id="ven">Sell</span><input type="range" id="ve" min="2" max="60" value="47" aria-label="Sell day"></label></div>
+      <p class="note">Sample prices made up for this demo. Not a real stock.</p></div></article>
+</div></section>
+
+<section id="labs">
+  <div class="in two"><h2>One of these logins worked</h2><p>Every dot is one real guess at an administrator password, 180,856 in all, from a log I searched in Linux and then again in Splunk. 180,855 failed. Tap the one that got in.</p></div>
+  <canvas id="dots" role="img" aria-label="A field of 180,856 red dots, one for each login attempt, with a single white dot for the one that succeeded"></canvas>
+  <div class="in find"><p class="big" id="dl" role="status">180,855 failed. One got in.</p><button class="b inv" id="dr">Search for code 230</button><p class="note">The counts are from my lab. Where each dot sits is random.</p></div>
+  <div class="in"><h3 class="sub">More from my labs</h3>
+    <p>These are guided labs in closed training networks, done with permission. The write ups are on GitHub.</p>
+    <div class="lab"><h4>Offense</h4><p>I took over a practice company network one step at a time: a reused password, a second account, then full administrator rights. Then I put it all back and wrote down how a defender would catch each step.</p><p class="to"><a target="_blank" rel="noopener" href="https://github.com/ImResilience-dev/KaizenByte-Dev/blob/main/Active%20Directory%20Breach">Active Directory breach</a><a target="_blank" rel="noopener" href="https://github.com/ImResilience-dev/KaizenByte-Dev/blob/main/Network%20Sniffing%20Techniques%20%E2%80%94%20MAC%20Flooding%20and%20DNS%20Poisoning">Network sniffing</a></p></div>
+    <div class="lab"><h4>Defense</h4><p>I worked one break in from both sides. First I guessed the password and logged in. Then I switched to the responder and collected the evidence. In another lab, I used Snort to flag password guessing and Wireshark to trace a hidden connection going out.</p><p class="to"><a target="_blank" rel="noopener" href="https://github.com/ImResilience-dev/KaizenByte-Dev/tree/main/cybersecurity-labs/security-operations/sec335-module-1-incident-response">Incident response</a><a target="_blank" rel="noopener" href="https://github.com/ImResilience-dev/KaizenByte-Dev/tree/main/cybersecurity-labs/Intrusion-Detection-Snort">Intrusion detection</a><a target="_blank" rel="noopener" href="https://github.com/ImResilience-dev/KaizenByte-Dev/tree/main/cybersecurity-labs/security-operations/ftp-log-analysis-linux-splunk">Log analysis</a></p></div>
+    <div class="lab"><h4>Artificial intelligence</h4><p>I ran a live sample of the WannaCry ransomware inside a sealed sandbox, with ChatGPT helping me plan the analysis. The report came back with 25 signs of infection. I also run my own team of agents, which is the ninth bit below.</p><p class="to"><a target="_blank" rel="noopener" href="https://github.com/ImResilience-dev/KaizenByte-Dev/tree/main/cybersecurity-labs/security-operations/chatgpt-cuckoo-sandbox-malware-analysis">Malware analysis</a><a href="#agents">My agents</a></p></div>
+    <div class="lab"><h4>Forensics</h4><p>I copied drives without touching the original, checked the copies by their fingerprints, and pulled the flag files out of the evidence with Autopsy.</p><p class="to"><a target="_blank" rel="noopener" href="https://github.com/ImResilience-dev/KaizenByte-Dev/tree/main/cybersecurity-labs/security-operations/sec335-module-2-the-imaging-process">Drive imaging</a><a target="_blank" rel="noopener" href="https://github.com/ImResilience-dev/KaizenByte-Dev/tree/main/cybersecurity-labs/security-operations/sec335-module-2-autopsy">Autopsy</a></p></div>
+    <div class="lab"><h4>Encryption</h4><p>I created key pairs, then signed, encrypted, and decrypted email with them.</p><p class="to"><a target="_blank" rel="noopener" href="https://github.com/ImResilience-dev/KaizenByte-Dev/tree/main/cybersecurity-labs/cryptography/openpgp-email-security">Email encryption</a></p></div>
+    <div class="lab"><h4>Cloud</h4><p>I finished courses in cloud computing and data center virtualization, and I run my agents on a cloud server that I am locking down step by step.</p><p class="to"><a href="#agents">My agents</a></p></div>
+  </div>
+</section>
+
+<section id="record"><div class="in">
+  <h2>Service record</h2>
+  <div class="span" aria-hidden="true"><div class="track"><i>Marine Corps</i><i></i><i><b>Air Force <span>help desk</span></b></i><i></i><i>DeVry University</i></div><div class="ticks"><span>2017</span><span>2019</span><span>2021</span><span>2023</span><span>2025</span><span>2027</span></div></div>
+
+  <div class="duty"><div class="who"><p class="yrs">2022 to 2023</p><h3>SMS Data Products Group</h3><p>Help desk specialist II for Air Force users, San Antonio</p></div>
+    <ul><li>I fixed login, network, software, and hardware problems for Air Force users, one ticket at a time.</li><li>I traced each fault up the network, from the cable to the connection.</li><li>I set up sign in and endpoint protection, and passed deeper problems to the right team.</li><li>I trained users to spot phishing and protect passwords. Repeat security tickets went down.</li></ul></div>
+
+  <div class="duty"><div class="who"><p class="yrs">2017 to 2022</p><h3>United States Marine Corps</h3><p>Automotive technician and logistics specialist</p></div>
+    <ul><li>I raised equipment readiness from 19 percent to 74 percent.</li><li>I supervised more than 12 people and kept every record accurate.</li><li>I found failures under time pressure and briefed leaders on status, risk, and what had to happen next.</li></ul></div>
+
+  <div class="duty"><div class="who"><p class="yrs">School</p></div>
+    <ul class="deg"><li><b>Bachelor of Science, Information Technology and Networking</b>DeVry University, cybersecurity concentration. Expected January 2027, with a 4.0 grade point average.</li><li><b>Associate of Applied Science, Information Technology and Networking</b>DeVry University, June 2025</li><li><b>Associate of Arts, General Studies</b>New Mexico State University, May 2017</li></ul></div>
+
+  <div class="duty certs"><div class="who"><p class="lbl">Certifications</p></div>
+    <p><b>Security+</b> valid through November 2028. <b>Network+</b> valid through February 2029. <b>Professional Penetration Tester Certificate</b> from Divergence Academy, September 2022. Studying for <b>CySA+</b> and <b>PenTest+</b>.</p></div>
+</div></section>
+
+<section class="ready"><div class="in">
+  <div class="two"><h2>Before the keyboard, I kept Marine diesel running</h2><p>Readiness went from 19 percent to 74 percent. Each truck here is one percent. I find the fault, fix it, and write it down. The machines changed. The job did not.</p></div>
+  <div id="fleet" role="img" aria-label="One hundred trucks. 19 were ready before, 55 more were brought back, and 26 were still down."></div>
+  <div class="key"><span>19 ready at the start</span><span>55 more brought back</span><span>26 still down</span></div>
+</div></section>
+
+<section id="next"><div class="in ninth">
+  <h2>The ninth bit</h2>
+  <div class="nine"><b class="big" id="n9">255</b><div class="cells" id="c9" aria-hidden="true"></div><button class="b" id="i9">Add one</button><p id="s9" role="status"></p></div>
+  <p class="lead9">Eight bits stop at 255. Add one more and you need a bigger number. My ninth bit was not assigned by anyone. It is a team of artificial intelligence agents that I designed and run like a chain of command.</p>
+</div></section>
+
+<section id="agents"><div class="in">
+  <div class="two"><h2>Give my agents an order</h2><p>This is a working model of the system. Pick an order and watch it move down the chain. Then try one that breaks the rules.</p></div>
+  <div class="row orders" id="ao" role="group" aria-label="Orders"></div>
+  <div class="hq">
+    <div class="org" id="org"><svg id="wires" aria-hidden="true"></svg>
+      <button data-a="ace">Ace<small>gives the order</small></button>
+      <button data-a="hermes">Hermes<small>commander</small></button>
+      <button data-a="nexus">Nexus<small>executive officer</small></button>
+      <button data-a="lincoln">Lincoln<small>records</small></button>
+      <button data-a="artemis">Artemis<small>cyber</small></button>
+      <button data-a="athena">Athena<small>markets</small></button>
+      <button data-a="atlas">Atlas<small>daily life</small></button>
+      <button data-a="cipher">Cipher<small>school</small></button>
+      <button data-a="sentry">Sentry<small>security</small></button>
+      <button data-a="recon">Recon<small>news</small></button>
+      <button data-a="ticker">Ticker<small>trade log</small></button>
+      <button data-a="tempo">Tempo<small>planning</small></button>
+      <button data-a="ledger">Ledger<small>budget</small></button>
+    </div>
+    <div class="comms"><div id="alog" role="log" aria-label="What the agents are doing"></div><div class="row gate" id="gate"></div></div>
+  </div>
+  <div class="rules"><h3 class="sub">The rules they work under</h3>
+    <ul><li>One agent, one job. Nobody works outside their lane.</li><li>Nothing goes out in my name until I say yes.</li><li>Nothing is deleted. It goes to the trash, where I can get it back.</li><li>If the instructions are missing, stop and ask. Do not guess.</li><li>Security changes follow one path: find it, ask me, fix it, check it, write it down.</li></ul>
+    <p>The real one runs on my own cloud server. My devices reach it over a private network, incoming messages are signed so a fake one gets ignored, and every agent reads and writes the same shared record. It is still being built, one bit at a time.</p></div>
+</div></section>
+
+<section id="plan"><div class="in nx">
+  <p class="kz" lang="ja" translate="no">改善</p>
+  <div><h2>Kaizen</h2>
+    <p>The first character means change and the second means good. Together they mean continuous improvement. That is the whole plan.</p>
+    <ol><li><h3>Foundation</h3><p>Networking, security, software, and data. Those are the eight projects above.</p></li>
+    <li><h3>Expansion</h3><p>Cloud security, automation with artificial intelligence, full stack development, and harder certifications.</p></li>
+    <li><h3>Sharing</h3><p>Cybersecurity labs, training, and what I learn, on video and in writing.</p></li></ol></div>
+</div></section>
+
+<section id="contact"><div class="ct">
+  <img src="ace.jpg" width="476" height="451" alt="Ace Kenway in a dark blazer and white shirt" loading="lazy">
+  <div><h2>Hiring, or just curious?</h2><p>Ask me about any of these projects. Email is the fastest way to reach me.</p>
+    <a class="em" href="mailto:alpha88@live.com">alpha88@live.com</a>
+    <div class="row"><button class="b" id="cp">Copy the address</button><button class="b inv" data-cv>Open my résumé</button></div><p class="vh" id="cs" role="status"></p>
+    <div class="lk"><a target="_blank" rel="me noopener" href="https://www.linkedin.com/in/acekenway">LinkedIn</a><a target="_blank" rel="me noopener" href="https://github.com/ImResilience-dev/KaizenByte-Dev">GitHub</a></div></div>
+</div></section>
+</main>
+<dialog id="cv" aria-labelledby="cvh">
+  <div class="cvbar"><button class="b" id="cvx">Close</button><button class="c" id="cvc"><span>Copy as text</span></button><span id="cvs" role="status"></span></div>
+  <div class="sheet" id="sheet">
+    <h2 id="cvh">Ace Kenway</h2>
+    <p><b>Security operations center analyst</b><br>alpha88@live.com<br>linkedin.com/in/acekenway</p>
+    <h3>Summary</h3>
+    <p>Information technology support professional moving into cybersecurity, with more than one year of help desk experience supporting Air Force users and CompTIA Security+ and Network+ certifications. Building practical skill through guided labs in Splunk, Linux, Wireshark, and Nessus. Marine Corps veteran known for disciplined troubleshooting, clear documentation, and teamwork.</p>
+    <h3>Skills</h3>
+    <ul><li><b>Monitoring:</b> Splunk and Linux log analysis, basic triage, documentation, and escalation</li><li><b>Networks:</b> TCP/IP, name lookups on port 53, web traffic on ports 80 and 443, file transfer on ports 20 and 21</li><li><b>Tools:</b> Wireshark, Nessus, Kali Linux, Snort, Autopsy</li><li><b>Support:</b> Ticketing, authentication, Windows, and connection problems</li><li><b>Artificial intelligence:</b> Designing and running a team of agents with approval rules and a shared record</li></ul>
+    <h3>Labs</h3>
+    <ul><li><b>Log analysis:</b> Compared failed and successful logins in a supplied log, first with Linux commands and then in Splunk.</li><li><b>Traffic analysis:</b> Used Wireshark to study connections, packet details, and signs of a denial of service attack.</li><li><b>Vulnerability assessment:</b> Ran a Nessus scan, reviewed the findings, and weighed what to fix first.</li><li><b>Secure network:</b> Built separate network segments, routing, access controls, and an encrypted tunnel between two sites in Cisco Packet Tracer.</li></ul>
+    <h3>Experience</h3>
+    <p><b>Help desk specialist II, SMS Data Products Group, San Antonio</b><br>September 2022 to October 2023</p>
+    <ul><li>Fixed endpoint, login, software, hardware, and network problems for Air Force users through a ticket system.</li><li>Kept clear ticket notes and steady service across assigned environments.</li><li>Supported authentication setup and endpoint protection, and escalated what needed deeper investigation.</li><li>Isolated faults one network layer at a time.</li><li>Trained users on phishing and password habits, which reduced repeat security tickets.</li></ul>
+    <p><b>Automotive technician and logistics specialist, United States Marine Corps</b><br>September 2017 to June 2022</p>
+    <ul><li>Raised equipment readiness from 19 percent to 74 percent through diagnostics, repair priorities, and team coordination.</li><li>Supervised more than 12 people while keeping procedures, equipment, and records in order.</li><li>Diagnosed failures under time pressure and briefed leaders on status, risk, and next steps.</li></ul>
+    <h3>Education</h3>
+    <ul><li><b>Bachelor of Science, Information Technology and Networking,</b> cybersecurity concentration. DeVry University, expected January 2027. 4.0 grade point average.</li><li><b>Associate of Applied Science, Information Technology and Networking.</b> DeVry University, June 2025.</li><li><b>Associate of Arts, General Studies.</b> New Mexico State University, May 2017.</li></ul>
+    <h3>Certifications</h3>
+    <ul><li>CompTIA Security+, valid through November 2028</li><li>CompTIA Network+, valid through February 2029</li><li>Cybersecurity Professional Penetration Tester Certificate, Divergence Academy, September 2022</li></ul>
+  </div>
+</dialog>
+<footer><div class="in">© 2026 Ace Kenway. KaizenByte.</div></footer>
+
+<script defer src="js/core.js"></script>
+<script defer src="js/byte.js"></script>
+<script defer src="js/irondome.js"></script>
+<script defer src="js/outrider.js"></script>
+<script defer src="js/flint.js"></script>
+<script defer src="js/shield.js"></script>
+<script defer src="js/panda.js"></script>
+<script defer src="js/path.js"></script>
+<script defer src="js/compass.js"></script>
+<script defer src="js/viper.js"></script>
+<script defer src="js/labs.js"></script>
+<script defer src="js/agents.js"></script>
+<script defer src="js/site.js"></script>
+</body>
+</html>
