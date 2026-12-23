@@ -1454,7 +1454,7 @@ h4 {
 /* Service record. The work leads; certifications are one line at the end. */
 .span .track {
   display: grid;
-  grid-template-columns: 8fr 58fr 2fr 14fr 1fr 37fr;
+  grid-template-columns: 5fr 61fr 2fr 14fr 1fr 37fr;
   height: clamp(56px, 7vw, 96px);
   background: var(--s);
 }
